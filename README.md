@@ -12,7 +12,7 @@ WOC's support channels operate independently, leaving customer data fragmented a
 
 ## Repository structure and artifacts
 
-| Milestone | Course lab | Reported completion | Contents |
+| Milestone | Course lab | Completion | Contents |
 | --- | --- | --- | --- |
 | 01 - Business Intelligence & Customer Insights | Lab 2 - Tableau Data Visualization | September 13, 2026 | WOC Tableau dashboard workbook, Tableau practice workbook, and reflection memo. The WOC analysis identifies ticket volume by channel/topic and supports prioritizing support demand. |
 | 02 - AI Business Intelligence & Process Design | Lab 6 - Gemini in Chrome Business Collaboration | October 28, 2026 | Group collaboration artifact covering information systems, CRM touchpoints, process design, risks, AI support, and human judgment. Its original case organization is ergonomic office furniture; it is retained as course evidence for the process-design milestone. |
