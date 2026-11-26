@@ -22,9 +22,6 @@ WOC's support channels operate independently, leaving customer data fragmented a
 
 `data/woc-customer-support-interactions.csv` is the course-provided Track B source dataset (800 customer-support records plus header). It includes ticket date, channel, topic, resolution time, fee-waiver status, and customer-satisfaction score.
 
-## Scope note
-
-Lab 11 was not completed in the course and is intentionally absent. The repository retains each submitted artifact in its original substantive context; it does not claim the non-WOC case studies were WOC deliverables.
 
 ## Suggested final recommendation
 
